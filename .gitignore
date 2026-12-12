@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Runtime data and generated files
+data/*.db
+data/*.sqlite
+*.log
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Model weights and caches (downloaded automatically)
+*.pt
+.ultralytics/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

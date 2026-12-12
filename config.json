@@ -1,0 +1,8 @@
+{
+  "project_name": "Smart Crowd Safety Monitoring and Risk Prediction System",
+  "default_model": "yolov8n.pt",
+  "person_class_id": 0,
+  "default_confidence": 0.35,
+  "default_capacity_threshold": 100,
+  "note": "Thresholds are demonstration defaults and must be calibrated for each venue."
+}

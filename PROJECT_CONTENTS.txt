@@ -1,0 +1,3 @@
+Smart Crowd Safety Monitoring and Risk Prediction System
+Includes source code, requirements, documentation, tests, and synthetic sample observations.
+YOLOv8n model weights are downloaded on first run; no large weights or real CCTV footage are bundled.
